@@ -1,0 +1,26 @@
+﻿.project-image {
+  width: 100%;
+}
+
+.case-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(calc(100% - 2rem), 48rem);
+  max-height: 88vh;
+  overflow-y: auto;
+}
+
+.case-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+html:has(.case-dialog[open]) {
+  overflow: hidden;
+}
+
+.case-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
